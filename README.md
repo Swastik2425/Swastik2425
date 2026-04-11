@@ -1,4 +1,4 @@
-![CODEBRAKERBOYY_header](https://user-images.githubusercontent.com/25181517/117185899-9ccba680-adda-11eb-9003-7c25da391b99.PNG)
+![Swastik2425](https://user-images.githubusercontent.com/25181517/117185899-9ccba680-adda-11eb-9003-7c25da391b99.PNG)
 <h1 align="left"> Hi, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
          alt="Waving hand animated gif"
          height="50"
@@ -19,7 +19,7 @@
   <table>
     <tr>
       <td>
-        <a href="https://github.com/CODEBRAKERBOYY?tab=repositories&q=&type=&language=c&sort=" target="_blank" title="View my C Programming repo(s)"> 
+        <a href="https://github.com/Swastik2425/C-Language-Programs-main&q=&type=&language=c&sort=" target="_blank" title="View my C Programming repo(s)"> 
           <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/C.svg" alt="c" width="40" height="40"/> 
         </a>
       </td>
