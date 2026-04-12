@@ -133,7 +133,7 @@
   <table>
     <tr>
       <td>
-          <a href="https://www.linkedin.com/in/alok-yadav-755673297/" target="_blank" title="Visit my Linkedin">
+          <a href="https://www.linkedin.com/in/swastik2425/" target="_blank" title="Visit my Linkedin">
             <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" width="40" height="40"/>
           </a>
       </td>
