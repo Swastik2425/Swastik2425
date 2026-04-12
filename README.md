@@ -152,11 +152,6 @@
             <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" width="40" height="40"/>
           </a>
       </td>
-      <td>
-          <a href="https://www.facebook.com/" target="_blank" title="Visit my facebook">
-            <img src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/facebook.svg" alt="facebook" width="40" height="40"/>
-          </a>
-      </td>
   </table>
 </div>
 
