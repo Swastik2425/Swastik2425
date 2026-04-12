@@ -19,7 +19,7 @@
   <table>
     <tr>
       <td>
-        <a href="https://github.com/Swastik2425/C-Language-Programs-main&q=&type=&language=c&sort=" target="_blank" title="View my C Programming repo(s)"> 
+        <a href="https://github.com/Swastik2425?tab=repositories&q=&type=&language=c&sort=" target="_blank" title="View my C Programming repo(s)"> 
           <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/C.svg" alt="c" width="40" height="40"/> 
         </a>
       </td>
