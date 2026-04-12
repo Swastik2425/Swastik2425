@@ -138,17 +138,17 @@
           </a>
       </td>
       <td>
-          <a href="https://twitter.com/" target="_blank" title="Visit my twitter">
+          <a href="https://x.com/Swastik2425/" target="_blank" title="Visit my twitter">
             <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" width="40" height="40"/>
           </a>
       </td>
       <td>
-         <a href="https://discord.gg/" target="_blank" title="Join My Discord Channel">
+         <a href="https://discord.com/channels/@me" target="_blank" title="Join My Discord Channel">
           <img src="https://www.svgrepo.com/show/452188/discord.svg" alt="discord" width="50" height="50" />
          </a>
       </td>
       <td>
-          <a href="https://www.instagram.com/iam_.abhir/" target="_blank" title="Visit my Instagram">
+          <a href="https://www.instagram.com/its_swastik24/" target="_blank" title="Visit my Instagram">
             <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" width="40" height="40"/>
           </a>
       </td>
